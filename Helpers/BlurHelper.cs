@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Runtime.InteropServices;
 
-namespace topicos_autosbd // Asegúrate de que esto diga el nombre de tu proyecto
+namespace topicos_autosbd
 {
     
     public static class BlurHelper

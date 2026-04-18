@@ -54,7 +54,7 @@
             // 
             // guna2Panel1
             // 
-            this.guna2Panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(150)))), ((int)(((byte)(15)))), ((int)(((byte)(15)))), ((int)(((byte)(15)))));
+            this.guna2Panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(150)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
             this.guna2Panel1.BorderRadius = 24;
             this.guna2Panel1.Controls.Add(this.botonFactura);
             this.guna2Panel1.Controls.Add(this.botonAlquilar);
@@ -84,7 +84,7 @@
             this.botonFactura.Font = new System.Drawing.Font("SF Pro Display", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.botonFactura.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(228)))), ((int)(((byte)(228)))), ((int)(((byte)(228)))));
             this.botonFactura.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(90)))), ((int)(((byte)(90)))), ((int)(((byte)(90)))));
-            this.botonFactura.Image = global::topicos_autosbd.Properties.Resources.facturaa;
+            this.botonFactura.Image = global::topicos_autosbd.Properties.Resources.icons8_bill_29;
             this.botonFactura.ImageAlign = System.Windows.Forms.HorizontalAlignment.Left;
             this.botonFactura.ImageSize = new System.Drawing.Size(32, 32);
             this.botonFactura.Location = new System.Drawing.Point(24, 415);
@@ -94,6 +94,7 @@
             this.botonFactura.TabIndex = 7;
             this.botonFactura.Text = "Factura";
             this.botonFactura.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
+            this.botonFactura.Click += new System.EventHandler(this.botonFactura_Click);
             // 
             // botonAlquilar
             // 
@@ -108,7 +109,7 @@
             this.botonAlquilar.Font = new System.Drawing.Font("SF Pro Display", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.botonAlquilar.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(228)))), ((int)(((byte)(228)))), ((int)(((byte)(228)))));
             this.botonAlquilar.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(90)))), ((int)(((byte)(90)))), ((int)(((byte)(90)))));
-            this.botonAlquilar.Image = global::topicos_autosbd.Properties.Resources.alquilarCarro;
+            this.botonAlquilar.Image = global::topicos_autosbd.Properties.Resources.icons8_car_rental_32__3_;
             this.botonAlquilar.ImageAlign = System.Windows.Forms.HorizontalAlignment.Left;
             this.botonAlquilar.ImageSize = new System.Drawing.Size(32, 32);
             this.botonAlquilar.Location = new System.Drawing.Point(24, 355);
@@ -118,6 +119,7 @@
             this.botonAlquilar.TabIndex = 6;
             this.botonAlquilar.Text = "Alquilar";
             this.botonAlquilar.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
+            this.botonAlquilar.Click += new System.EventHandler(this.botonAlquilar_Click);
             // 
             // botonAutos
             // 
@@ -132,7 +134,7 @@
             this.botonAutos.Font = new System.Drawing.Font("SF Pro Display", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.botonAutos.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(228)))), ((int)(((byte)(228)))), ((int)(((byte)(228)))));
             this.botonAutos.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(90)))), ((int)(((byte)(90)))), ((int)(((byte)(90)))));
-            this.botonAutos.Image = global::topicos_autosbd.Properties.Resources.icons8_car_32;
+            this.botonAutos.Image = global::topicos_autosbd.Properties.Resources.icons8_car_32__1_;
             this.botonAutos.ImageAlign = System.Windows.Forms.HorizontalAlignment.Left;
             this.botonAutos.ImageSize = new System.Drawing.Size(32, 32);
             this.botonAutos.Location = new System.Drawing.Point(24, 295);
@@ -142,6 +144,7 @@
             this.botonAutos.TabIndex = 5;
             this.botonAutos.Text = "Autos";
             this.botonAutos.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
+            this.botonAutos.Click += new System.EventHandler(this.botonAutos_Click);
             // 
             // botonGrupo
             // 
@@ -166,6 +169,7 @@
             this.botonGrupo.TabIndex = 4;
             this.botonGrupo.Text = "Grupo";
             this.botonGrupo.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
+            this.botonGrupo.Click += new System.EventHandler(this.botonGrupo_Click);
             // 
             // botonClientes
             // 
@@ -180,7 +184,7 @@
             this.botonClientes.Font = new System.Drawing.Font("SF Pro Display", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.botonClientes.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(228)))), ((int)(((byte)(228)))), ((int)(((byte)(228)))));
             this.botonClientes.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(90)))), ((int)(((byte)(90)))), ((int)(((byte)(90)))));
-            this.botonClientes.Image = global::topicos_autosbd.Properties.Resources.clientee;
+            this.botonClientes.Image = global::topicos_autosbd.Properties.Resources.icons8_client_281;
             this.botonClientes.ImageAlign = System.Windows.Forms.HorizontalAlignment.Left;
             this.botonClientes.ImageSize = new System.Drawing.Size(32, 32);
             this.botonClientes.Location = new System.Drawing.Point(24, 175);
@@ -190,6 +194,7 @@
             this.botonClientes.TabIndex = 3;
             this.botonClientes.Text = "Clientes";
             this.botonClientes.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
+            this.botonClientes.Click += new System.EventHandler(this.botonClientes_Click);
             // 
             // guna2Panel3
             // 
@@ -209,7 +214,7 @@
             this.guna2PictureBox1.ImageRotate = 0F;
             this.guna2PictureBox1.Location = new System.Drawing.Point(24, 12);
             this.guna2PictureBox1.Name = "guna2PictureBox1";
-            this.guna2PictureBox1.Size = new System.Drawing.Size(127, 82);
+            this.guna2PictureBox1.Size = new System.Drawing.Size(127, 88);
             this.guna2PictureBox1.TabIndex = 1;
             this.guna2PictureBox1.TabStop = false;
             // 
@@ -226,7 +231,7 @@
             this.botonOficina.Font = new System.Drawing.Font("SF Pro Display", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.botonOficina.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(228)))), ((int)(((byte)(228)))), ((int)(((byte)(228)))));
             this.botonOficina.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(90)))), ((int)(((byte)(90)))), ((int)(((byte)(90)))));
-            this.botonOficina.Image = global::topicos_autosbd.Properties.Resources.oficina;
+            this.botonOficina.Image = global::topicos_autosbd.Properties.Resources.icons8_office_32;
             this.botonOficina.ImageAlign = System.Windows.Forms.HorizontalAlignment.Left;
             this.botonOficina.ImageSize = new System.Drawing.Size(32, 32);
             this.botonOficina.Location = new System.Drawing.Point(24, 115);
@@ -248,11 +253,12 @@
             // contenedorPanel
             // 
             this.contenedorPanel.AutoScroll = true;
-            this.contenedorPanel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            this.contenedorPanel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(120)))), ((int)(((byte)(15)))), ((int)(((byte)(15)))), ((int)(((byte)(15)))));
             this.contenedorPanel.Dock = System.Windows.Forms.DockStyle.Fill;
             this.contenedorPanel.Location = new System.Drawing.Point(175, 0);
             this.contenedorPanel.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             this.contenedorPanel.Name = "contenedorPanel";
+            this.contenedorPanel.Padding = new System.Windows.Forms.Padding(0, 12, 0, 12);
             this.contenedorPanel.Size = new System.Drawing.Size(1105, 720);
             this.contenedorPanel.TabIndex = 1;
             // 
@@ -264,7 +270,7 @@
             // 
             // guna2Panel2
             // 
-            this.guna2Panel2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            this.guna2Panel2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(120)))), ((int)(((byte)(15)))), ((int)(((byte)(15)))), ((int)(((byte)(15)))));
             this.guna2Panel2.Controls.Add(this.guna2ControlBox4);
             this.guna2Panel2.Controls.Add(this.guna2ControlBox5);
             this.guna2Panel2.Controls.Add(this.guna2ControlBox6);
@@ -283,7 +289,7 @@
             this.guna2ControlBox4.FillColor = System.Drawing.Color.Transparent;
             this.guna2ControlBox4.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
             this.guna2ControlBox4.HoverState.IconColor = System.Drawing.Color.White;
-            this.guna2ControlBox4.IconColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(21)))), ((int)(((byte)(21)))));
+            this.guna2ControlBox4.IconColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.guna2ControlBox4.Location = new System.Drawing.Point(1012, 0);
             this.guna2ControlBox4.Margin = new System.Windows.Forms.Padding(3, 0, 0, 0);
             this.guna2ControlBox4.Name = "guna2ControlBox4";
@@ -299,7 +305,7 @@
             this.guna2ControlBox5.FillColor = System.Drawing.Color.Transparent;
             this.guna2ControlBox5.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
             this.guna2ControlBox5.HoverState.IconColor = System.Drawing.Color.White;
-            this.guna2ControlBox5.IconColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(21)))), ((int)(((byte)(21)))));
+            this.guna2ControlBox5.IconColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.guna2ControlBox5.Location = new System.Drawing.Point(1044, 0);
             this.guna2ControlBox5.Margin = new System.Windows.Forms.Padding(3, 0, 0, 0);
             this.guna2ControlBox5.Name = "guna2ControlBox5";
@@ -314,7 +320,7 @@
             this.guna2ControlBox6.FillColor = System.Drawing.Color.Transparent;
             this.guna2ControlBox6.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
             this.guna2ControlBox6.HoverState.IconColor = System.Drawing.Color.White;
-            this.guna2ControlBox6.IconColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(21)))), ((int)(((byte)(21)))));
+            this.guna2ControlBox6.IconColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.guna2ControlBox6.Location = new System.Drawing.Point(1076, 0);
             this.guna2ControlBox6.Margin = new System.Windows.Forms.Padding(3, 0, 0, 0);
             this.guna2ControlBox6.Name = "guna2ControlBox6";

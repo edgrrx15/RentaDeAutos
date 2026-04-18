@@ -1,7 +1,8 @@
-﻿using Guna.UI2.WinForms; // Asegúrate de tener esta referencia para los botones
+using Guna.UI2.WinForms; 
 using System;
 using System.Drawing;
 using System.Windows.Forms;
+using topicos_autosbd.UsersControl;
 
 namespace topicos_autosbd
 {
@@ -13,33 +14,24 @@ namespace topicos_autosbd
             this.Load += Form1_Load;
         }
 
+
         private void Form1_Load(object sender, EventArgs e)
         {
             // Aplica el efecto de blur de fondo
             BlurHelper.AplicarBlur(this.Handle);
-            botonOficina.PerformClick(); 
+            botonOficina.PerformClick();
         }
-
-        // --- FUNCIONES DE AYUDA ---
-
-        // Función para cambiar el color del botón activo
         private void ResaltarBoton(Guna2Button botonActivo)
         {
-            // Recorremos todos los controles dentro del panel lateral (el padre del botón)
             foreach (Control ctrl in botonActivo.Parent.Controls)
             {
-                // Si encontramos un botón de Guna, lo hacemos transparente
                 if (ctrl is Guna2Button)
                 {
                     ((Guna2Button)ctrl).FillColor = Color.Transparent;
                 }
             }
-
-            // Coloreamos únicamente el botón que acabamos de presionar
-            botonActivo.FillColor = Color.FromArgb(90, 90, 90);
+            botonActivo.FillColor = Color.FromArgb(120, 90, 90, 90);
         }
-
-        // Función para inyectar el UserControl en el panel central
         private void CargarUserControl(UserControl uc)
         {
             uc.Dock = DockStyle.Fill;
@@ -47,9 +39,6 @@ namespace topicos_autosbd
             contenedorPanel.Controls.Add(uc);
             uc.BringToFront();
         }
-
-        // --- EVENTOS CLICK DE LOS BOTONES ---
-
         private void botonOficina_Click(object sender, EventArgs e)
         {
             ResaltarBoton((Guna2Button)sender);
@@ -59,31 +48,52 @@ namespace topicos_autosbd
         private void botonClientes_Click(object sender, EventArgs e)
         {
             ResaltarBoton((Guna2Button)sender);
-            // CargarUserControl(new UcClientes());
+            CargarUserControl(new cliente());
+        }
+
+        public void IrAClientes()
+        {
+            ResaltarBoton(botonClientes);
+            CargarUserControl(new cliente());
         }
 
         private void botonGrupo_Click(object sender, EventArgs e)
         {
             ResaltarBoton((Guna2Button)sender);
-            // CargarUserControl(new UcGrupo());
+            CargarUserControl(new grupoCarros());
         }
 
         private void botonAutos_Click(object sender, EventArgs e)
         {
             ResaltarBoton((Guna2Button)sender);
-            // CargarUserControl(new UcAutos());
+            CargarUserControl(new autos());
+        }
+
+        public void IrAAlquilar(string matricula, string marcaModelo, System.Drawing.Image foto, string idGrupo)
+        {
+            ResaltarBoton(botonAlquilar);
+            alquilar alq = new alquilar();
+            CargarUserControl(alq);
+            alq.PreCargarCoche(matricula, marcaModelo, foto, idGrupo);
         }
 
         private void botonAlquilar_Click(object sender, EventArgs e)
         {
             ResaltarBoton((Guna2Button)sender);
-            // CargarUserControl(new UcAlquilar());
+            CargarUserControl(new alquilar());
+        }
+
+        public void IrAFactura()
+        {
+            ResaltarBoton(botonFactura);
+            var f = new factura();
+            CargarUserControl(f);
         }
 
         private void botonFactura_Click(object sender, EventArgs e)
         {
             ResaltarBoton((Guna2Button)sender);
-            // CargarUserControl(new UcFactura());
+            CargarUserControl(new factura());
         }
     }
 }

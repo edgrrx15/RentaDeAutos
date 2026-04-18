@@ -63,69 +63,9 @@ namespace topicos_autosbd.Properties {
         /// <summary>
         ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap actualizar {
-            get {
-                object obj = ResourceManager.GetObject("actualizar", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap alquilarCarro {
-            get {
-                object obj = ResourceManager.GetObject("alquilarCarro", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
-        /// </summary>
         internal static System.Drawing.Bitmap carlogo_72 {
             get {
                 object obj = ResourceManager.GetObject("carlogo-72", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap carro {
-            get {
-                object obj = ResourceManager.GetObject("carro", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap cliente {
-            get {
-                object obj = ResourceManager.GetObject("cliente", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap clientee {
-            get {
-                object obj = ResourceManager.GetObject("clientee", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap facturaa {
-            get {
-                object obj = ResourceManager.GetObject("facturaa", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -143,9 +83,9 @@ namespace topicos_autosbd.Properties {
         /// <summary>
         ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap guardar {
+        internal static System.Drawing.Bitmap guardarr {
             get {
-                object obj = ResourceManager.GetObject("guardar", resourceCulture);
+                object obj = ResourceManager.GetObject("guardarr", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -153,9 +93,9 @@ namespace topicos_autosbd.Properties {
         /// <summary>
         ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap icons8_car_32 {
+        internal static System.Drawing.Bitmap icons8_add_29 {
             get {
-                object obj = ResourceManager.GetObject("icons8-car-32", resourceCulture);
+                object obj = ResourceManager.GetObject("icons8-add-29", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -163,9 +103,9 @@ namespace topicos_autosbd.Properties {
         /// <summary>
         ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap icons8_cerrar_ventana_24 {
+        internal static System.Drawing.Bitmap icons8_add_291 {
             get {
-                object obj = ResourceManager.GetObject("icons8-cerrar-ventana-24", resourceCulture);
+                object obj = ResourceManager.GetObject("icons8-add-291", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -173,9 +113,9 @@ namespace topicos_autosbd.Properties {
         /// <summary>
         ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap icons8_edificio_34 {
+        internal static System.Drawing.Bitmap icons8_bill_29 {
             get {
-                object obj = ResourceManager.GetObject("icons8-edificio-34", resourceCulture);
+                object obj = ResourceManager.GetObject("icons8-bill-29", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -183,9 +123,9 @@ namespace topicos_autosbd.Properties {
         /// <summary>
         ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap icons8_edificio_48 {
+        internal static System.Drawing.Bitmap icons8_cancel_32 {
             get {
-                object obj = ResourceManager.GetObject("icons8-edificio-48", resourceCulture);
+                object obj = ResourceManager.GetObject("icons8-cancel-32", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -193,9 +133,9 @@ namespace topicos_autosbd.Properties {
         /// <summary>
         ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap icons8_update_32 {
+        internal static System.Drawing.Bitmap icons8_car_32__1_ {
             get {
-                object obj = ResourceManager.GetObject("icons8-update-32", resourceCulture);
+                object obj = ResourceManager.GetObject("icons8-car-32 (1)", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -203,9 +143,9 @@ namespace topicos_autosbd.Properties {
         /// <summary>
         ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap limpiar {
+        internal static System.Drawing.Bitmap icons8_car_rental_32__3_ {
             get {
-                object obj = ResourceManager.GetObject("limpiar", resourceCulture);
+                object obj = ResourceManager.GetObject("icons8-car-rental-32 (3)", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -213,9 +153,9 @@ namespace topicos_autosbd.Properties {
         /// <summary>
         ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap limpiar1 {
+        internal static System.Drawing.Bitmap icons8_client_281 {
             get {
-                object obj = ResourceManager.GetObject("limpiar1", resourceCulture);
+                object obj = ResourceManager.GetObject("icons8-client-281", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -223,9 +163,29 @@ namespace topicos_autosbd.Properties {
         /// <summary>
         ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap oficina {
+        internal static System.Drawing.Bitmap icons8_delete_29 {
             get {
-                object obj = ResourceManager.GetObject("oficina", resourceCulture);
+                object obj = ResourceManager.GetObject("icons8-delete-29", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap icons8_edit_28 {
+            get {
+                object obj = ResourceManager.GetObject("icons8-edit-28", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap icons8_office_32 {
+            get {
+                object obj = ResourceManager.GetObject("icons8-office-32", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

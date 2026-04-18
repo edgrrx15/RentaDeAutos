@@ -12,6 +12,8 @@
     <FileAlignment>512</FileAlignment>
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
     <Deterministic>true</Deterministic>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
     <PlatformTarget>AnyCPU</PlatformTarget>
@@ -44,6 +46,15 @@
     </Reference>
     <Reference Include="Microsoft.Bcl.AsyncInterfaces, Version=9.0.0.7, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
       <HintPath>..\packages\Microsoft.Bcl.AsyncInterfaces.9.0.7\lib\net462\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Web.WebView2.Core, Version=1.0.3856.49, Culture=neutral, PublicKeyToken=2a8ab48044d2601e, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Web.WebView2.1.0.3856.49\lib\net462\Microsoft.Web.WebView2.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Web.WebView2.WinForms, Version=1.0.3856.49, Culture=neutral, PublicKeyToken=2a8ab48044d2601e, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Web.WebView2.1.0.3856.49\lib\net462\Microsoft.Web.WebView2.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Web.WebView2.Wpf, Version=1.0.3856.49, Culture=neutral, PublicKeyToken=2a8ab48044d2601e, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Web.WebView2.1.0.3856.49\lib\net462\Microsoft.Web.WebView2.Wpf.dll</HintPath>
     </Reference>
     <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
       <HintPath>..\packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
@@ -107,7 +118,9 @@
     <Reference Include="WindowsBase" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Data\conexion.cs" />
     <Compile Include="Helpers\BlurHelper.cs" />
+    <Compile Include="Helpers\FacturaPdfHelper.cs" />
     <Compile Include="Form1.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -116,6 +129,54 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="UsersControl\alquilar.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UsersControl\alquilar.Designer.cs">
+      <DependentUpon>alquilar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UsersControl\autos.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UsersControl\CocheCard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UsersControl\FormAgregarCoche.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UsersControl\FormAgregarCoche.Designer.cs">
+      <DependentUpon>FormAgregarCoche.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UsersControl\CocheCard.Designer.cs">
+      <DependentUpon>CocheCard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UsersControl\FacturaCard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UsersControl\FacturaCard.Designer.cs">
+      <DependentUpon>FacturaCard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UsersControl\autos.Designer.cs">
+      <DependentUpon>autos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UsersControl\cliente.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UsersControl\cliente.Designer.cs">
+      <DependentUpon>cliente.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UsersControl\factura.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UsersControl\factura.Designer.cs">
+      <DependentUpon>factura.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UsersControl\grupoCarros.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UsersControl\grupoCarros.Designer.cs">
+      <DependentUpon>grupoCarros.cs</DependentUpon>
+    </Compile>
     <Compile Include="UsersControl\oficina.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -135,6 +196,30 @@
       <DependentUpon>Resources.resx</DependentUpon>
       <DesignTime>True</DesignTime>
     </Compile>
+    <EmbeddedResource Include="UsersControl\alquilar.resx">
+      <DependentUpon>alquilar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UsersControl\autos.resx">
+      <DependentUpon>autos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UsersControl\cliente.resx">
+      <DependentUpon>cliente.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UsersControl\CocheCard.resx">
+      <DependentUpon>CocheCard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UsersControl\FacturaCard.resx">
+      <DependentUpon>FacturaCard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UsersControl\factura.resx">
+      <DependentUpon>factura.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UsersControl\FormAgregarCoche.resx">
+      <DependentUpon>FormAgregarCoche.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UsersControl\grupoCarros.resx">
+      <DependentUpon>grupoCarros.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="UsersControl\oficina.resx">
       <DependentUpon>oficina.cs</DependentUpon>
     </EmbeddedResource>
@@ -153,56 +238,50 @@
     <None Include="App.config" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Resources\officina.png" />
-  </ItemGroup>
-  <ItemGroup>
     <None Include="Resources\carlogo-72.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\cliente.png" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\grupo.png" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Resources\carro.png" />
+    <None Include="Resources\icons8-cancel-32.png" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Resources\icons8-car-32.png" />
+    <None Include="Resources\guardarr.png" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Resources\icons8-edificio-34.png" />
+    <None Include="Resources\icons8-office-32.png" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Resources\icons8-edificio-48.png" />
+    <None Include="Resources\icons8-client-281.png" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Resources\alquilarCarro.png" />
+    <None Include="Resources\icons8-car-32 %281%29.png" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Resources\facturaa.png" />
+    <None Include="Resources\icons8-car-rental-32 %283%29.png" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Resources\icons8-cerrar-ventana-24.png" />
+    <None Include="Resources\icons8-bill-29.png" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Resources\clientee.png" />
+    <None Include="Resources\icons8-edit-28.png" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Resources\guardar.png" />
+    <None Include="Resources\icons8-delete-29.png" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Resources\actualizar.png" />
+    <None Include="Resources\icons8-add-29.png" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Resources\icons8-update-32.png" />
+    <None Include="Resources\icons8-add-291.png" />
   </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\limpiar.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\limpiar1.png" />
-  </ItemGroup>
-  <ItemGroup />
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Import Project="..\packages\Microsoft.Web.WebView2.1.0.3856.49\build\Microsoft.Web.WebView2.targets" Condition="Exists('..\packages\Microsoft.Web.WebView2.1.0.3856.49\build\Microsoft.Web.WebView2.targets')" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>Este proyecto hace referencia a los paquetes NuGet que faltan en este equipo. Use la restauración de paquetes NuGet para descargarlos. Para obtener más información, consulte http://go.microsoft.com/fwlink/?LinkID=322105. El archivo que falta es {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.Web.WebView2.1.0.3856.49\build\Microsoft.Web.WebView2.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.Web.WebView2.1.0.3856.49\build\Microsoft.Web.WebView2.targets'))" />
+  </Target>
 </Project>
